@@ -1,9 +1,9 @@
 ## WebSocket Protocol Setup (Backend)
 ### Broker Backed Messaging
 - StompEndpoint - `/ws-prototype`
-    - StompClient is created with above endpoint, means WebSocket connection is established.
+    - StompClient is created with the above endpoint, which means WebSocket connection is established.
 - In Memory MessageBroker
-    - Application DestinationPrefixes - `/bot/booking`  
+    - Application DestinationPrefixes - `/booking`  
         - Any messages that come to above prefix will be routed to `@MessageMapping(“/message/{uuid}”)` annotated methods
             - @Payload ChatMessage
     - SimpleBroker - `/meetingroom` 
